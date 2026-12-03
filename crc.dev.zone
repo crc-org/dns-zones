@@ -24,10 +24,6 @@ $ORIGIN crc.dev.
 _github-challenge-crc-org-org   IN TXT "5b41ebcdee"
 _dmarc          IN      TXT     "v=DMARC1; p=reject;"
 
-blog            IN      CNAME   webredir.gandi.net.
-doc             IN      CNAME   docs
-docs            IN      CNAME   webredir.gandi.net.
-download        IN      CNAME   webredir.gandi.net.
-www             IN      CNAME   code-ready.github.io.
+www            IN      CNAME   code-ready.github.io.
 
 _srv.dns-test       IN      SRV     10 10 1234  crc.dev.
